@@ -1,0 +1,236 @@
+.k-main {
+	position: relative;
+	
+	.k-form {
+		margin-top: 88rpx;
+		.k-only {background-color: rgb(245, 247, 250) !important;}
+		
+		.k-card {
+			margin-bottom: 16rpx;
+			background-color: #FFF;
+			&.k-pl44 .u-form-item {padding-left: 44rpx;}
+			.u-form-item {padding: 0 30rpx;}
+			.k-time {min-width: 320rpx;}
+			
+			/deep/ .u-form-item__body__left__content__label {
+				padding-right: 14rpx;
+				
+				span {
+					width: 100%;
+					display: block;
+					text-align-last: justify !important;
+				}
+			}
+			
+			/deep/ .u-radio-group {
+				align-items: center;
+				justify-content: end;
+				gap: 20rpx;
+			}
+			
+			.ql-container {
+				height: auto;
+				min-height: auto;
+				max-height: 400rpx;
+			}
+			
+			.k-label {
+				height: 72rpx;
+				display: flex;
+				padding: 0 30rpx;
+				flex-direction: row;
+				align-items: center;
+				justify-content: space-between;
+				border-bottom: 1rpx solid rgb(214, 215, 217);
+				
+				.k-txt {
+					width: 150rpx;
+					display: block;
+					font-size: 28rpx;
+					padding-left: 12rpx;
+					text-align-last: justify !important;
+				}
+			}
+			
+			.k-thumb {
+				display: flex;
+				align-items: center;
+				flex-direction: row;
+				padding: 20rpx 30rpx;
+				justify-content: space-between;
+				
+				.k-labels {
+					width: 150rpx;
+					display: block;
+					font-size: 28rpx;
+					padding-left: 16rpx;
+					text-align-last: justify !important;
+				}
+				
+				.k-up {
+					gap: 8rpx;
+					display: flex;
+					align-items: center;
+				}
+			}
+			
+			.k-desc {
+				.k-l {
+					height: 88rpx;
+					display: flex;
+					margin: 0 30rpx;
+					align-items: center;
+					justify-content: space-between;
+					border-bottom: 1rpx solid rgb(214, 215, 217);
+					
+					.k-t {
+						width: 150rpx;
+						display: block;
+						font-size: 30rpx;
+						padding-left: 12rpx;
+						text-align-last: justify !important;
+					}
+				}
+			}
+		}
+		
+		.k-btn {
+			gap: 16rpx;
+			display: flex;
+			margin: 0 30rpx;
+			margin-bottom: 16rpx;
+			flex-direction: row;
+		}
+		
+		.k-more {
+			gap: 16rpx;
+			display: flex;
+			margin: 0 30rpx;
+			flex-direction: column;
+			margin-bottom: 16rpx;
+		}
+	}
+	
+	/deep/ .u-navbar__content__right__text span {color: #000;}
+	/deep/ .u-navbar__content__title {color: #000;}
+	
+	.k-page {
+		gap: 30rpx;
+		top: 130rpx;
+		right: 30rpx;
+		display: flex;
+		position: fixed;
+		flex-direction: column;
+		
+		.k-y {
+			padding: 44rpx 24rpx;
+			background-color: #2E74FF;
+			border-radius: 50%;
+			
+			text {
+				color: #FFF;
+				font-size: 28rpx;
+			}
+		}
+	}
+}
+
+.k-log {
+	height: 80vh;
+	display: flex;
+	flex-direction: column;
+	
+	.k-title {
+		height: 44rpx;
+		margin: 30rpx;
+		position: relative;
+		
+		.k-txt {
+			display: block;
+			font-size: 36rpx;
+			font-weight: bold;
+			line-height: 44rpx;
+			text-align: center;
+		}
+		
+		.k-icon {
+			top: 4rpx;
+			right: 0rpx;
+			position: absolute;
+		}
+	}
+	
+	.k-list {
+		flex: 1;
+		
+		/deep/ .k-vo {
+			gap: 16rpx;
+			display: flex;
+			margin: 0 30rpx;
+			padding: 24rpx 0;
+			margin-bottom: 16rpx;
+			background-color: #FFF;
+			flex-direction: column;
+			border-bottom: 1rpx solid rgb(214, 215, 217);
+			
+			.k-top {
+				gap: 24rpx;
+				display: flex;
+				align-items: start;
+				.k-tit {flex: 1;}
+				
+				.k-hit {
+					gap: 8rpx;
+					display: flex;
+					flex-shrink: 0;
+					align-items: center;
+				}
+			}
+			
+			.k-middle {
+				gap: 24rpx;
+				display: flex;
+				position: relative;
+				background-color: #FFF;
+				.k-icon {height: 84rpx;}
+				
+				.k-c {
+					flex: 1;
+					min-width: 0;
+					max-width: 100%;
+					font-size: 28rpx;
+					word-break: break-all;
+					overflow-wrap: break-word;
+				}
+			}
+			
+			.k-footer {
+				gap: 24rpx;
+				display: flex;
+				flex-direction: row;
+				
+				.k-time {
+					flex: 1;
+					gap: 4rpx;
+					display: flex;
+					align-items: center;
+					.k-icon {height: 28rpx;}
+				}
+				
+				.k-count {
+					flex: 1;
+					display: flex;
+					
+					.k-item {
+						flex: 1;
+						gap: 4rpx;
+						display: flex;
+						align-items: center;
+						justify-content: flex-end;
+						.k-icon {height: 28rpx;}
+					}
+				}
+			}
+		}
+	}
+}

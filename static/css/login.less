@@ -1,0 +1,58 @@
+.k-main {
+	min-height: 100vh;
+	background-image: url(~@/static/img/bg.png);
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	
+	.k-logo {
+		margin: 0 30rpx;
+		padding-top: 4vh;
+		margin-bottom: 48rpx;
+		.l-thumb {width: 320rpx;}
+	}
+	
+	.l-content {
+		margin: 0 30rpx;
+		margin-bottom: 4vh;
+		
+		.k-form-box {
+			height: 520rpx;
+			padding: 0 30rpx;
+			margin-top: 60rpx;
+			border-radius: 8rpx;
+			background-color: #FFF;
+			box-shadow: 0 0 16rpx rgba(7, 40, 95, 0.05);
+			margin-bottom: 4vh;
+			
+			.k-agreement {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				padding: 30rpx 0;
+			}
+			
+			.k-code {margin-left: 16rpx;}
+			/deep/ .u-input__content__clear {
+				position: relative;
+				top: 4rpx;
+			}
+		}
+	}
+	
+	.k-other {
+		display: flex;
+		margin: 0 30rpx;
+		align-items: center;
+		margin-bottom: 30rpx;
+		flex-direction: column;
+		justify-content: center;
+		.k-divider {width: 344rpx;}
+		
+		.k-switch {
+			display: flex;
+			align-items: center;
+			flex-direction: column;
+			.k-type {margin-top: 12rpx;}
+		}
+	}
+}
